@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>BitAnime poster verification pending</title><style>body{font-family:system-ui;background:#0b0d12;color:#f3f4f6;padding:32px;max-width:760px;margin:auto}code{color:#7dd3fc}li{margin:.6rem 0}</style><h1>Poster verification not yet built</h1><p>This source archive does not contain the 308-title export or locally encoded poster assets. Do not treat any old contact sheet as verified.</p><p>On an internet-connected PC, run:</p><pre>npm install --no-save sharp
+node tools/build-canon.mjs --backup bitanime-backup.json
+node tools/build-posters.mjs --backup bitanime-backup.json --expected=308
+EXPECTED_CATALOG_COUNT=308 node tools/verify-posters.mjs --expected=308</pre><p>After a successful run, this file is replaced by a generated contact sheet for visual review.</p></html>
